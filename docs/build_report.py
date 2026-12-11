@@ -27,7 +27,7 @@ team_rows = [["S.No", "Name", "Reg. No"]] + [[str(i+1), n or "&nbsp;", r or "&nb
 s = [Paragraph("Loan Approval Engine - Project Report", T),
      Paragraph("Winter Break Training Programme | Project #3 | Banking | Intermediate", S),
      Spacer(1, 3), tbl(team_rows, [14*mm, 100*mm, 68*mm]), Spacer(1, 2),
-     Paragraph("GitHub: ______________________________________", B)]
+     Paragraph("GitHub: https://github.com/Eshwar-143sai/loan-approval-engine", B)]
 
 s += [Paragraph("1. Problem and approach", H),
  Paragraph("Banks must decide quickly and consistently whether to approve a loan. Our engine takes an applicant (age, income, credit score, existing EMIs) and a loan request "
